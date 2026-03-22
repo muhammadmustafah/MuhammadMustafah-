@@ -1,0 +1,1 @@
+“Animated African folktale in a lush green forest, a funny monkey sitting on a tree eating fruits, a clever rabbit standing below, cinematic lighting, colorful environment, expressive characters, cartoon style, smooth animation, characters talking in Hausa language, lip sync, vibrant African storytelling style, 15 seconds short film”
